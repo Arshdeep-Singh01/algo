@@ -44,3 +44,26 @@ Block of Code:
 |   |   |   |   |   |
 |   |   |   |   |   |
 |   |   |   |   |   |
+
+
+# LaTeX 
+
+$x = \frac{-b \\pm \sqrt{b^2 - 4ac}}{2a}$
+
+## Mermaid
+
+```mermaid
+pie title What Voldemort doesn't have?
+         "FRIENDS" : 2
+         "FAMILY" : 3
+         "NOSE" : 45
+```
+
+
+
+
+
+
+
+
+
